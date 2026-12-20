@@ -1,7 +1,7 @@
 [
   {
     "id": "li2026see",
-    "title": "Seeing or Knowing? Visual Context Sensitivity in Multimodal Large Language Models",
+    "title": "Disentangling Visual Context and Prior Conflicts in Multimodal LLMs",
     "authors": [
       "Jiaang Li",
       "Chengzu Li",
@@ -11,10 +11,95 @@
       "Serge Belongie",
       "Vésteinn Snæbjarnarson"
     ],
-    "venue": "UniWorld@ECCV 2026",
+    "venue": "ICLR 2027",
     "paper_url": "https://arxiv.org/abs/2607.26326",
-    "image": "images/li2026see.png",
+    "image": "images/li2026see.png?v=20261219",
+    "links": [
+      {
+        "name": "code",
+        "url": "https://github.com/jiaangli/visual-context-sensitivity"
+      },
+      {
+        "name": "data",
+        "url": "https://huggingface.co/datasets/jaagli/WhatIfVis"
+      }
+    ]
+  },
+  {
+    "id": "villarcorrales2026jepav",
+    "title": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+    "authors": [
+      "Angel Villar-Corrales*",
+      "Phillip Rust*",
+      "Or Tal*",
+      "Revant Teotia*",
+      "Dongyan Lin",
+      "Jiaang Li",
+      "Mahi Luthra",
+      "Yosuke Higuchi",
+      "Jiayi Shen",
+      "Tom Fizycki",
+      "Charles-Éric Saint-James",
+      "Surya Parimi",
+      "Balázs Kégl",
+      "Emmanuel Dupoux",
+      "Juan Pino"
+    ],
+    "venue": "arXiv 2026",
+    "venue_note": "(Work done at Meta)",
+    "paper_url": "https://arxiv.org/abs/2611.37579",
+    "image": "images/villarcorrales2026jepav.png",
+    "links": [
+      {
+        "name": "code",
+        "url": "https://github.com/facebookresearch/jep-av"
+      }
+    ]
+  },
+  {
+    "id": "wang2026xmatte",
+    "title": "X-Matte: VAE-Free Pixel-Space Flow Matching for Single-Step Image Matting",
+    "authors": [
+      "Zanyi Wang",
+      "Jiaang Li",
+      "Dengyang Jiang",
+      "Ziru Wang",
+      "Chengzu Li",
+      "Davit Abrahamyan",
+      "Harry Yang",
+      "Serge Belongie",
+      "Mengmeng Wang"
+    ],
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2611.33874",
+    "image": "images/wang2026xmatte.png",
     "links": []
+  },
+  {
+    "id": "liu2026langsvg",
+    "title": "Lang-SVG: Hierarchical Image Vectorization with Language Priors",
+    "authors": [
+      "Xi Liu",
+      "Chaoyi Zhou",
+      "Run Wang",
+      "Jiaang Li",
+      "Feng Luo",
+      "Junxiang Huang",
+      "Siyu Huang"
+    ],
+    "venue": "NeurIPS 2026",
+    "paper_url": "https://arxiv.org/abs/2611.15941",
+    "image": "images/liu2026langsvg.png",
+    "links": [
+      {
+        "name": "project page",
+        "url": "https://xiliu8006.github.io/Lang-SVG/"
+      },
+      {
+        "name": "code",
+        "url": "https://github.com/xiliu8006/LangSVG"
+      }
+    ]
   },
   {
     "id": "li2026think",
@@ -83,6 +168,7 @@
   },
   {
     "id": "xinyi2025othello",
+    "hidden": true,
     "title": "What if Othello-Playing Language Models Could See?",
     "authors": [
       "Xinyi Chen*",
@@ -146,6 +232,7 @@
   },
   {
     "id": "wenyan2024foodieqa",
+    "hidden": true,
     "title": "FoodieQA: A Multimodal Dataset for Fine-Grained Understanding of Chinese Food Culture",
     "authors": [
       "Wenyan Li",
@@ -177,6 +264,7 @@
   },
   {
     "id": "wenyan2024robcap",
+    "hidden": true,
     "title": "Understanding Retrieval Robustness for Retrieval-Augmented Image Captioning",
     "authors": [
       "Wenyan Li",

@@ -12,26 +12,69 @@
 		gtag('config', 'G-YZ39CFPSHV');
 	</script>
 
-	<title>Jiaang Li</title>
+	<title>Jiaang Li — ELLIS PhD Student, University of Copenhagen</title>
 
 	<meta name="author" content="Jiaang Li">
+	<meta name="description" content="Jiaang Li — ELLIS PhD student at the Pioneer Centre for Artificial Intelligence, University of Copenhagen. Research in Computer Vision and Multimodal LLM & World Model.">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a5f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='28' fill='%23faf9f6'%3EJL%3C/text%3E%3C/svg%3E">
 
-	<link rel="stylesheet" type="text/css" href="css/stylesheet.css">
-	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<!-- Prevent theme flash -->
+	<script>
+		(function () {
+			try {
+				const saved = localStorage.getItem('theme');
+				if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+					document.documentElement.setAttribute('data-theme', 'dark');
+				}
+			} catch (e) {}
+		})();
+	</script>
+
+	<!-- Editorial academic typography -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" type="text/css" href="css/stylesheet.css?v=20261219-2">
+	<link rel="stylesheet" type="text/css" href="css/style.css?v=20261219-2">
 
 	<!-- Data loading and rendering modules -->
-	<script src="js/data-loader.js"></script>
-	<script src="js/renderer.js"></script>
+	<script src="js/data-loader.js?v=20261219-2"></script>
+	<script src="js/renderer.js?v=20261219-2"></script>
 </head>
 
 <body>
-	<div class="container">
+	<!-- Sticky Top Navigation -->
+	<header class="site-nav" id="top">
+		<div class="nav-inner">
+			<a class="nav-brand" href="#about">Jiaang Li</a>
+			<nav class="nav-links" aria-label="Primary navigation">
+				<a href="#about">About</a>
+				<a href="#news">News</a>
+				<a href="#publications">Publications</a>
+				<a href="#services">Services</a>
+				<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark/light theme">
+					<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<circle cx="12" cy="12" r="4"></circle>
+						<path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+					</svg>
+					<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+					</svg>
+				</button>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
 		<!-- Hero / Profile Section -->
-		<section class="profile-section">
+		<section class="profile-card" id="about">
 			<div class="profile-text">
 				<h1 class="profile-name">Jiaang Li</h1>
-				<div id="bio-content">
+				<p class="profile-subtitle" id="profile-subtitle"></p>
+				<div class="profile-interests" id="profile-interests"></div>
+				<div class="profile-bio" id="bio-content">
 					<!-- Bio content will be loaded dynamically -->
 				</div>
 				<div class="profile-links" id="profile-links">
@@ -39,40 +82,76 @@
 				</div>
 			</div>
 			<div class="profile-photo">
-				<img id="profile-image" alt="profile photo" src="images/profile.jpg">
+				<img id="profile-image" alt="Jiaang Li profile photo" src="images/profile.jpg">
 			</div>
 		</section>
 
 		<!-- News Section -->
-		<section class="content-section">
-			<h2 class="section-heading">News</h2>
-			<ul class="news-list" id="news-list">
-				<!-- News items will be loaded dynamically -->
-			</ul>
+		<section class="content-section" id="news">
+			<div class="section-header">
+				<h2 class="section-heading">News</h2>
+			</div>
+			<div class="news-card">
+				<ul class="news-list" id="news-list">
+					<!-- News items will be loaded dynamically -->
+				</ul>
+			</div>
 		</section>
 
 		<!-- Publications Section -->
-		<section class="content-section">
-			<h2 class="section-heading">Publications & Preprints</h2>
-			<span class="note">* denotes equal contribution</span>
+		<section class="content-section" id="publications">
+			<div class="section-header section-header-row">
+				<div class="section-title-group">
+					<h2 class="section-heading">Selected Publications</h2>
+					<span class="note">* denotes equal contribution</span>
+				</div>
+				<a class="scholar-link" href="https://scholar.google.com/citations?user=RTmTPqQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+						<path d="M6 12v5c3 3 9 3 12 0v-5"/>
+					</svg>
+					<span>Full list on Google Scholar</span>
+					<svg class="icon-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<path d="M7 17 17 7M7 7h10v10"/>
+					</svg>
+				</a>
+			</div>
 			<div id="publications-list" class="publications-list">
 				<!-- Publications will be loaded dynamically -->
 			</div>
 		</section>
 
 		<!-- Services Section -->
-		<section class="content-section">
-			<h2 class="section-heading">Services</h2>
-			<ul class="services-list">
-				<li>Reviewer: ICML, ICLR, NeurIPS, ACL Rolling Reviewer</li>
-			</ul>
+		<section class="content-section" id="services">
+			<div class="section-header">
+				<h2 class="section-heading">Academic Services</h2>
+			</div>
+			<div class="services-card">
+				<div class="service-row">
+					<span class="service-label">Reviewer</span>
+					<div class="service-chips">
+						<span class="service-chip">ICML</span>
+						<span class="service-chip">ICLR</span>
+						<span class="service-chip">NeurIPS</span>
+						<span class="service-chip">ACL Rolling Review (ARR)</span>
+					</div>
+				</div>
+			</div>
 		</section>
 
 		<!-- Footer -->
 		<footer class="site-footer">
-			<p>This page design is based on a template from <a href="https://jonbarron.info/">Jon Barron</a>. Big thanks!</p>
-			<p>&copy; Jiaang Li <span class="date">2026</span></p>
+			<p>Inspired by <a href="https://jonbarron.info/" target="_blank" rel="noopener noreferrer">Jon Barron</a>'s academic template · &copy; Jiaang Li <span class="date">2026</span></p>
 		</footer>
+	</main>
+
+	<!-- Image Lightbox Modal -->
+	<div class="lightbox" id="img-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+		<button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+		<figure class="lightbox-figure">
+			<img id="lightbox-img" src="" alt="">
+			<figcaption id="lightbox-caption"></figcaption>
+		</figure>
 	</div>
 
 	<!-- Initialize and render all content -->
@@ -80,6 +159,17 @@
 		document.addEventListener('DOMContentLoaded', async () => {
 			const renderer = new ContentRenderer();
 			await renderer.renderAll();
+
+			// Theme toggle
+			const toggleBtn = document.getElementById('theme-toggle');
+			if (toggleBtn) {
+				toggleBtn.addEventListener('click', () => {
+					const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+					const next = isDark ? 'light' : 'dark';
+					document.documentElement.setAttribute('data-theme', next);
+					try { localStorage.setItem('theme', next); } catch (e) {}
+				});
+			}
 		});
 	</script>
 

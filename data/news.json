@@ -1,7 +1,15 @@
 [
-    {
+  {
+    "date": "2026-12",
+    "content": "Our paper <a href='https://arxiv.org/abs/2607.26326'>Disentangling Visual Context and Prior Conflicts in Multimodal LLMs</a> was accepted at ICLR 2027!"
+  },
+  {
+    "date": "2026-11",
+    "content": "Gave a talk on <a href='https://arxiv.org/abs/2607.26326'>Disentangling Visual Context and Prior Conflicts in Multimodal LLMs</a> at <a href='https://www.aicentre.dk/events/20261127-last-fridays-talks-fine-grained-analysis'>Last Fridays Talks: Fine-grained Analysis</a>!"
+  },
+  {
     "date": "2026-09",
-    "content": "Our paper <a href=''>Lang-SVG</a> was accepted at NeurIPS 2026!"
+    "content": "Our paper <a href='https://arxiv.org/abs/2611.15941'>Lang-SVG</a> was accepted at NeurIPS 2026!"
   },
   {
     "date": "2026-08",
